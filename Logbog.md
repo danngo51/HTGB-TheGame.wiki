@@ -1,6 +1,7 @@
 
 # 20/09-22 
 **Tidspunkt:** 08-16
+
 Vi har sat og lavet vores samarbejdskontrakt, hvor vi også fik startet på vejlederkontrakten. Dagen har bestået af et vejledermøde ved middagstid, hvor vi fik diskuteret med vejleder, om hvorvidt vores kontrakter har fejl og mangler. Vi har også sat og snakket om, hvordan de kommende møder skal foregå. 
 
 Her fik vi skrevet et uddrag af begge kontrakter, hvor vi derefter påbegyndte en diskussion om vores mulige problemformulering.  
