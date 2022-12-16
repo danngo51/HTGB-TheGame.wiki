@@ -44,3 +44,114 @@ Til slut har vi lavet agenda for vores møde på mandag efter undervisning, hvor
 ## 16-18 
 
 I dag blev vi færdige med designet af vores poster, hvor vi fik implementeret alle vores punkter, såsom problemformulering, metodeafsnit og problemanalysen.  
+
+
+# 04/10-22 
+
+## 08-16 
+
+Vi startede dagen ud med fremlæggelser af vores posters, hvor vi fik en del feedback, som vi skal få implementeret i vores projekt. Fremlæggelserne varede til kl. 11, hvorefter vi valgte at sidde med rettelser og tilføjelser til posteren.  
+
+
+# 11/10-22 
+
+## 08-16 
+
+Dagen startede med et vejledermøde, hvor vi diskuterede lidt frem og tilbage angående hvordan vores spil helt konkret skal bygges op. Vejleder hjalp os med at diskutere emner vi ikke havde overvejet endnu, hvor vi fik diskuteret, hvordan vi vil implementere flere rum, hvordan vores rum skal bestå af dage i ugen, og hvordan vores pointsystem skal være. 
+
+Efter vejledermødet fik vi tegnet vores spil visuelt på tavlen, diskuteret hvordan vores pointsystem skal fungere og uddelegeret nogle opgaver vi hver især skal få færdiggjort i efterårsferien. Derudover fik vi startet lidt på programmering af vores tekstbaserede spil, hvor vi f.eks. har fået lavet nogle kommandoer.  
+
+
+# 25/10-22 
+
+## 08-16 
+
+Vi har haft et online vejledermøde i dag, hvor vi blev bedt om at færdiggøre UML-diagrammer og færdiggøre programmeringen af vores tekstbaserede spil. 
+
+Ellers har vi i løbet af dagen sat og skrevet videre i rapporten, kigget på UML-diagrammer og programmeret videre i vores tekstbaserede spil.  
+
+
+# 01/11-22 
+
+## 08-16 
+
+Dagen startede med et vejledermøde, hvor vi lagde fokus på samarbejdet i gruppen, vores samlede produktivitet og vores fremmøde. Vi er derfor begyndt med at arbejde mere med Trello, hvor vi effektivt uddelegerer opgaver og kan følge med på hvilken fase de forskellige opgaver er på.  
+
+Vi fik uddelegeret opgaver, hvor Danieal og Amila havde fokus på programmeringen af diverse dele af spillet, Peter og Mustafa havde fokus på f.eks. UML-diagrammer, CRC-kort og noun-verb analyse, og Dan havde fokus på overordnet rapportskrivning.  
+
+Resten af dagen gik på at arbejde videre med vores uddelegerede opgaver. Til slut aftalte vi, at vi skal være færdige med opgaverne til på søndag og mødes igen på fredag. 
+
+
+# 04/11-22 
+
+## 14-16 
+
+Vi har arbejdet videre med programmeringen, rapporten, UML-diagrammerne, CRC-kortene og noun-verb analysen i dag.  
+
+I spillet har vi i dag fået lavet en player class, hvor vi også har implementeret koden til vores pointsystem. I rapporten har vi blandet andet fået skrevet en mere fyldestgørende problemanalyse med metodeafsnit.  
+
+Vi har aftalt at mødes igen i morgen for at få færdiggjort opgaverne.  
+
+
+# 05/11-22 
+
+## 10-15 
+
+Dagen i dag har vi brugt på at blive helt færdige med vores UML-diagrammer, CRC-kort og noun-verb analyse. Vi har finpudset vores tekstbaserede spil, så vi ikke har nogen fejl og mangler til midtvejsevalueringen på tirsdag.  
+
+Vi afsluttede mødet ved at aftale at mødes på mandag, så vi kan få gjort vores PowerPoint præsentation færdig.  
+
+
+# 07/11-22 
+
+## 08-12 
+
+I dag har vi fået uddelegeret forskellige punkter i vores PowerPoint præsentation, så vi kan få præsentationen færdiggjort.  
+
+Inden vi afsluttede mødet, da vi blev færdige med vores PowerPoint, fik vi aftalt at mødes før fremlæggelserne i morgen, så vi kan dobbelttjekke, at alt er klart til fremlæggelsen.
+
+
+# 08/11-22 
+
+## 08-16 
+
+Vi har sat og finpudset vores PowerPoint præsentation, hvor vi også har gennemtjekket vores tekstbaserede kode, så 1. iteration er klar til at blive afleveret i aften. Da vi følte, at alt var klart til fremlæggelsen, sad vi bare og øvede præsentationen igennem et par gange indtil kl. blev 12, hvor fremlæggelserne begyndte.  
+
+
+# 15/11-22 
+
+## 08-16 
+  
+Dagen er gået med at ændre på hele koden, hvor vi har fået lavet separate klasser til alle dagene vi har med i spillet. Vi har også lavet separate klasser til alle aktiviteterne, da vi mente det ville være nemmere at arbejde med GUI på denne måde.  
+
+Eftersom vi har ændret så meget i koden, har vi igen skullet ordne mange bugs, som poppede op i spillet, hvilket vi brugte resten af dagen på.  
+
+
+# 22/11-22 
+
+## 08-16 
+
+Vi startede dagen med et vejledermøde, hvor der var fokus på, hvordan vi skal programmere vores spil, så det fungerer med vores GUI.  
+
+Efter vejledermødet gik vi i gang med at sætte GitHub op, så det fungerer for os alle, eftersom nogle af os havde problemer med at få det til at fungere. Derefter sad vi og brugte tid på at lære, hvordan man implementerer GUI til et spil, da vi stadig følte, at vi ikke havde nok viden til at komme i gang med det.  
+
+Hen mod slutningen af mødet uddelegerede vi vores diverse rum rundt i gruppen, så vi effektivt kan starte med at designe rummene med SceneBuilder. Mustafa fik ”weekday” og ”Fitness” rummene, Peter fik ”Kantine” rummet, Danieal fik ”Rygeskur” rummet, Amila fik ”Drikke” rummet og Dan fik til opgave at stå for, at dørene fungerede som de skulle i alle rummene, hvor han også fik ”MainHub” rummet.  
+
+Vi kom så i gang med at kode vores første scene, hvor vi kunne skifte rum via nogle døre. 
+
+Gruppen har aftalt at mødes på mandag, så vi kan komme i gang med at arbejde på de forskellige rum i spillet.  
+
+
+# 28/11-22 
+
+## 10-14 
+
+I dag har vi valgt at sætte os sammen, så vi alle kunne hjælpe hinanden med SceneBuilder. Vi har brugt alle timerne på at blive enige om, hvordan vores fælles assets i rummene skal se ud, og på at designe vores rum rent grafisk med SceneBuilder.  
+
+Vi har også fået implementeret nogle knapper i spillet, såsom f.eks. ”Tilbage” knappen i hvert rum, hvor vi har fået skrevet noget kode til den, så den tager spilleren tilbage til vores main hub.  
+
+I morgen er planen at vi skal være færdige med at designe alle vores rum rent grafisk, så vi kan komme i gang med at kode vores aktiviteter ind i rummene.
+
+
+
+
