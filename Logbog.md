@@ -10,8 +10,7 @@ Vi afsluttede vores interne møde med at aftale tidspunkt og agenda for det komm
 
 
 # 23/09-22 
-
-## 10-12 
+**10-12 **
 
 I dag har vi færdiggjort vores samarbejdskontrakt og vejlederkontrakt, hvor vi fik finjusteret i dem.  
 
