@@ -20,8 +20,7 @@ Mødet sluttede med, at vi lavede en agenda for vejledermødet på tirsdag, hvor
 
 
 # 27/09-22 
-
-## 08-16 
+**Tidspunkt: 08-16**
 
 Vi startede med et morgenmøde med vejleder, hvor Dan var referent og Peter var dirigent. Her kom vi ind på, hvad vi tænkte vores spil-ide skal være. Vi gennemgik også vores problemformulering, hvor vi fik pointeret adskillige ting vi lige skal sætte fokus på. 
 
@@ -31,8 +30,7 @@ Dette møde afsluttede vi med at aftale at mødes i morgen i mellemmodulet, for 
 
 
 # 28/09-22 
-
-## 14-16 
+**Tidspunkt: 14-16**
 
 Vi har alle sat og arbejdet videre med problemtræ, problemanalyse, poster og faglitteratur, hvor vi hjalp hinanden efter behov.  
 
@@ -40,22 +38,19 @@ Til slut har vi lavet agenda for vores møde på mandag efter undervisning, hvor
 
 
 # 03/10-22 
-
-## 16-18 
+**Tidspunkt: 16-18**
 
 I dag blev vi færdige med designet af vores poster, hvor vi fik implementeret alle vores punkter, såsom problemformulering, metodeafsnit og problemanalysen.  
 
 
 # 04/10-22 
-
-## 08-16 
+**Tidspunkt: 08-16**
 
 Vi startede dagen ud med fremlæggelser af vores posters, hvor vi fik en del feedback, som vi skal få implementeret i vores projekt. Fremlæggelserne varede til kl. 11, hvorefter vi valgte at sidde med rettelser og tilføjelser til posteren.  
 
 
 # 11/10-22 
-
-## 08-16 
+**Tidspunkt: 08-16**
 
 Dagen startede med et vejledermøde, hvor vi diskuterede lidt frem og tilbage angående hvordan vores spil helt konkret skal bygges op. Vejleder hjalp os med at diskutere emner vi ikke havde overvejet endnu, hvor vi fik diskuteret, hvordan vi vil implementere flere rum, hvordan vores rum skal bestå af dage i ugen, og hvordan vores pointsystem skal være. 
 
@@ -63,8 +58,7 @@ Efter vejledermødet fik vi tegnet vores spil visuelt på tavlen, diskuteret hvo
 
 
 # 25/10-22 
-
-## 08-16 
+**Tidspunkt: 08-16**
 
 Vi har haft et online vejledermøde i dag, hvor vi blev bedt om at færdiggøre UML-diagrammer og færdiggøre programmeringen af vores tekstbaserede spil. 
 
@@ -72,8 +66,7 @@ Ellers har vi i løbet af dagen sat og skrevet videre i rapporten, kigget på UM
 
 
 # 01/11-22 
-
-## 08-16 
+**Tidspunkt: 08-16**
 
 Dagen startede med et vejledermøde, hvor vi lagde fokus på samarbejdet i gruppen, vores samlede produktivitet og vores fremmøde. Vi er derfor begyndt med at arbejde mere med Trello, hvor vi effektivt uddelegerer opgaver og kan følge med på hvilken fase de forskellige opgaver er på.  
 
@@ -83,8 +76,7 @@ Resten af dagen gik på at arbejde videre med vores uddelegerede opgaver. Til sl
 
 
 # 04/11-22 
-
-## 14-16 
+**Tidspunkt: 08-16**
 
 Vi har arbejdet videre med programmeringen, rapporten, UML-diagrammerne, CRC-kortene og noun-verb analysen i dag.  
 
