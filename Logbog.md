@@ -1,6 +1,6 @@
 
 # 20/09-22 
-**Tidspunkt 08-16**
+**Tidspunkt: 08-16**
 
 Vi har sat og lavet vores samarbejdskontrakt, hvor vi også fik startet på vejlederkontrakten. Dagen har bestået af et vejledermøde ved middagstid, hvor vi fik diskuteret med vejleder, om hvorvidt vores kontrakter har fejl og mangler. Vi har også sat og snakket om, hvordan de kommende møder skal foregå. 
 
@@ -10,7 +10,7 @@ Vi afsluttede vores interne møde med at aftale tidspunkt og agenda for det komm
 
 
 # 23/09-22 
-**10-12**
+**Tidspunkt: 10-12**
 
 I dag har vi færdiggjort vores samarbejdskontrakt og vejlederkontrakt, hvor vi fik finjusteret i dem.  
 
