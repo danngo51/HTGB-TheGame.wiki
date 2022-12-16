@@ -1,7 +1,6 @@
 
 # 20/09-22 
-**Tidspunkt:** 16-18
-
+**Tidspunkt:** 08-16
 Vi har sat og lavet vores samarbejdskontrakt, hvor vi også fik startet på vejlederkontrakten. Dagen har bestået af et vejledermøde ved middagstid, hvor vi fik diskuteret med vejleder, om hvorvidt vores kontrakter har fejl og mangler. Vi har også sat og snakket om, hvordan de kommende møder skal foregå. 
 
 Her fik vi skrevet et uddrag af begge kontrakter, hvor vi derefter påbegyndte en diskussion om vores mulige problemformulering.  
@@ -10,7 +9,7 @@ Vi afsluttede vores interne møde med at aftale tidspunkt og agenda for det komm
 
 
 # 23/09-22 
-**Tidspunkt: 10-12**
+**Tidspunkt:** 10-12
 
 I dag har vi færdiggjort vores samarbejdskontrakt og vejlederkontrakt, hvor vi fik finjusteret i dem.  
 
@@ -20,7 +19,7 @@ Mødet sluttede med, at vi lavede en agenda for vejledermødet på tirsdag, hvor
 
 
 # 27/09-22 
-**Tidspunkt: 08-16**
+**Tidspunkt:** 08-16
 
 Vi startede med et morgenmøde med vejleder, hvor Dan var referent og Peter var dirigent. Her kom vi ind på, hvad vi tænkte vores spil-ide skal være. Vi gennemgik også vores problemformulering, hvor vi fik pointeret adskillige ting vi lige skal sætte fokus på. 
 
@@ -30,7 +29,7 @@ Dette møde afsluttede vi med at aftale at mødes i morgen i mellemmodulet, for 
 
 
 # 28/09-22 
-**Tidspunkt: 14-16**
+**Tidspunkt:** 14-16
 
 Vi har alle sat og arbejdet videre med problemtræ, problemanalyse, poster og faglitteratur, hvor vi hjalp hinanden efter behov.  
 
@@ -38,19 +37,19 @@ Til slut har vi lavet agenda for vores møde på mandag efter undervisning, hvor
 
 
 # 03/10-22 
-**Tidspunkt: 16-18**
+**Tidspunkt:** 16-18
 
 I dag blev vi færdige med designet af vores poster, hvor vi fik implementeret alle vores punkter, såsom problemformulering, metodeafsnit og problemanalysen.  
 
 
 # 04/10-22 
-**Tidspunkt: 08-16**
+**Tidspunkt:** 08-16
 
 Vi startede dagen ud med fremlæggelser af vores posters, hvor vi fik en del feedback, som vi skal få implementeret i vores projekt. Fremlæggelserne varede til kl. 11, hvorefter vi valgte at sidde med rettelser og tilføjelser til posteren.  
 
 
 # 11/10-22 
-**Tidspunkt: 08-16**
+**Tidspunkt:** 08-16
 
 Dagen startede med et vejledermøde, hvor vi diskuterede lidt frem og tilbage angående hvordan vores spil helt konkret skal bygges op. Vejleder hjalp os med at diskutere emner vi ikke havde overvejet endnu, hvor vi fik diskuteret, hvordan vi vil implementere flere rum, hvordan vores rum skal bestå af dage i ugen, og hvordan vores pointsystem skal være. 
 
@@ -58,7 +57,7 @@ Efter vejledermødet fik vi tegnet vores spil visuelt på tavlen, diskuteret hvo
 
 
 # 25/10-22 
-**Tidspunkt: 08-16**
+**Tidspunkt:** 08-16
 
 Vi har haft et online vejledermøde i dag, hvor vi blev bedt om at færdiggøre UML-diagrammer og færdiggøre programmeringen af vores tekstbaserede spil. 
 
@@ -66,7 +65,7 @@ Ellers har vi i løbet af dagen sat og skrevet videre i rapporten, kigget på UM
 
 
 # 01/11-22 
-**Tidspunkt: 08-16**
+**Tidspunkt:** 08-16
 
 Dagen startede med et vejledermøde, hvor vi lagde fokus på samarbejdet i gruppen, vores samlede produktivitet og vores fremmøde. Vi er derfor begyndt med at arbejde mere med Trello, hvor vi effektivt uddelegerer opgaver og kan følge med på hvilken fase de forskellige opgaver er på.  
 
@@ -76,7 +75,7 @@ Resten af dagen gik på at arbejde videre med vores uddelegerede opgaver. Til sl
 
 
 # 04/11-22 
-**Tidspunkt: 08-16**
+**Tidspunkt:** 08-16
 
 Vi har arbejdet videre med programmeringen, rapporten, UML-diagrammerne, CRC-kortene og noun-verb analysen i dag.  
 
@@ -86,8 +85,7 @@ Vi har aftalt at mødes igen i morgen for at få færdiggjort opgaverne.
 
 
 # 05/11-22 
-
-## 10-15 
+**Tidspunkt:** 10-15
 
 Dagen i dag har vi brugt på at blive helt færdige med vores UML-diagrammer, CRC-kort og noun-verb analyse. Vi har finpudset vores tekstbaserede spil, så vi ikke har nogen fejl og mangler til midtvejsevalueringen på tirsdag.  
 
@@ -95,8 +93,7 @@ Vi afsluttede mødet ved at aftale at mødes på mandag, så vi kan få gjort vo
 
 
 # 07/11-22 
-
-## 08-12 
+**Tidspunkt:** 08-12
 
 I dag har vi fået uddelegeret forskellige punkter i vores PowerPoint præsentation, så vi kan få præsentationen færdiggjort.  
 
@@ -104,15 +101,13 @@ Inden vi afsluttede mødet, da vi blev færdige med vores PowerPoint, fik vi aft
 
 
 # 08/11-22 
-
-## 08-16 
+**Tidspunkt:** 08-16
 
 Vi har sat og finpudset vores PowerPoint præsentation, hvor vi også har gennemtjekket vores tekstbaserede kode, så 1. iteration er klar til at blive afleveret i aften. Da vi følte, at alt var klart til fremlæggelsen, sad vi bare og øvede præsentationen igennem et par gange indtil kl. blev 12, hvor fremlæggelserne begyndte.  
 
 
 # 15/11-22 
-
-## 08-16 
+**Tidspunkt:** 08-16
   
 Dagen er gået med at ændre på hele koden, hvor vi har fået lavet separate klasser til alle dagene vi har med i spillet. Vi har også lavet separate klasser til alle aktiviteterne, da vi mente det ville være nemmere at arbejde med GUI på denne måde.  
 
@@ -120,8 +115,7 @@ Eftersom vi har ændret så meget i koden, har vi igen skullet ordne mange bugs,
 
 
 # 22/11-22 
-
-## 08-16 
+**Tidspunkt:** 08-16
 
 Vi startede dagen med et vejledermøde, hvor der var fokus på, hvordan vi skal programmere vores spil, så det fungerer med vores GUI.  
 
@@ -135,8 +129,7 @@ Gruppen har aftalt at mødes på mandag, så vi kan komme i gang med at arbejde 
 
 
 # 28/11-22 
-
-**10-14**
+**Tidspunkt:** 10-14
 
 I dag har vi valgt at sætte os sammen, så vi alle kunne hjælpe hinanden med SceneBuilder. Vi har brugt alle timerne på at blive enige om, hvordan vores fælles assets i rummene skal se ud, og på at designe vores rum rent grafisk med SceneBuilder.  
 
@@ -146,8 +139,7 @@ I morgen er planen at vi skal være færdige med at designe alle vores rum rent 
 
 
 # 29/11-22 
-
-08-16   
+**Tidspunkt:** 08-16
 
 Dagen startede med et vejledermøde, hvor vi havde problemer med at få vores images til at fungere samtidigt i SceneBuilder og IntelliJ. Vi brugte lidt tid på at snakke om dette, hvorefter vi efter vejledermødet gik i gang med at løse problemet.  
 
@@ -157,8 +149,7 @@ Hen mod slutningen af mødet har vi aftalt at mødes online i morgen, så vi kan
 
 
 # 30/11-22 
-
-12-15   
+**Tidspunkt:** 12-15 
 
 Vi har arbejdet videre med at kode de diverse aktiviteter ind i rummene, hvor Peter, Amila, Mustafa og Danieal har fået til opgave at få faktaboks og pointsystem til at fungere i deres rum. Dan har kodet videre på ”MainHub” og ”Weekday”, for at f.eks. implementere, at spilleren skal igennem alle rummene kronologisk første gang spillet spilles.  
 
@@ -166,8 +157,7 @@ Vi har aftalt at mødes online igen på lørdag, for at arbejde videre med ovens
 
 
 # 03/12-22 
-
-13-16 
+**Tidspunkt:** 13-16
 
 I dag har vi bare arbejdet videre med de samme opgaver som i går. Vi har haft det lidt svært med at få de forskellige aktiviteter til at fungere i nogle af rummene, da der var en del bøvl med ”NullPointerException”. Vores generelle stats system har vi fået til at fungere, hvor vi mangler at implementere de forskellige pointsystemer til de passende rum, f.eks. at rygning i rygerummet trækker point fra lungerne og hjertet.  
 
@@ -175,8 +165,7 @@ Vi har aftalt at mødes igen mandag, så vi kan få arbejdet videre.
 
 
 # 05/12-22 
-
-13-16 
+**Tidspunkt:** 13-16
 
 Vi har haft de samme problemer med ”NullPointerException” som i lørdags. Vi har arbejdet videre med vores rum, hvor nogle af rummene har fået de sidste små detaljer tilføjet, og resten af rummene stadig mangler at få faktaboksene og pointsystemet implementeret.  
 
@@ -184,8 +173,7 @@ Derudover har vi haft en del problemer med vores merging af vores branches, da d
 
 
 # 06/12-22 
-
-08-23 
+**Tidspunkt:** 08-23
 
 Dagen startede ud med, at vi fandt ud af, at vores ”NullPointerException” forekom, fordi vi skulle lave forskellige controllers til vores rum. Da vi ordnede dette fik vi aktiviteterne til at fungere i rummene, eftersom vores ChoiceBox endelig virker.  
 
@@ -197,8 +185,7 @@ Til slut tog vi alle tid til at dobbelttjekke, at alt virkede som det skulle, in
 
 
 # 13/12-22 
-
-08-16 
+**Tidspunkt:** 08-16
 
 Det første vi gjorde i dag, var at uddelegere emnerne i rapporten, så vi alle vidste hvad vi hver især skulle lave. Resten af dagen gik med rapportskrivning, hvor vi i slutningen på dagen aftalte at mødes online på torsdag, så vi kan skrive konklusionen og perspektiveringen sammen.  
 
@@ -206,26 +193,14 @@ Vi har aftalt internt at blive færdige med vores uddelegerede opgaver inden tor
 
 
 # 15/12-22 
-
-10-02 
+**Tidspunkt:** 10-02
 
  Til i dag har vi haft opgaver, som vi skulle være færdige med. Derudover har der været resterende opgaver, som vi også har uddelegeret mellem hinanden. Vi aftalte også at det vi ikke blev færdige med i dag skal laves til i morgen, så vi bare skal fokusere på det sidste og korrekturlæsning.  
 
 
 # 16/12-22 
-
-10-16 
+**Tidspunkt:** 10-16
 
 I dag har vi brugt på at skrive procesevaluering, konklusion og løse ender vi ikke blev færdige med i går. Derudover endte vi med til sidst at læse alt igennem for at omformulere og korrekturlæsning inden vi skulle aflevere. 
-
-
-
-
-
-
-
-
-
-
 
 
