@@ -144,13 +144,95 @@ Gruppen har aftalt at mødes på mandag, så vi kan komme i gang med at arbejde 
 
 # 28/11-22 
 
-## 10-14 
+**10-14**
 
 I dag har vi valgt at sætte os sammen, så vi alle kunne hjælpe hinanden med SceneBuilder. Vi har brugt alle timerne på at blive enige om, hvordan vores fælles assets i rummene skal se ud, og på at designe vores rum rent grafisk med SceneBuilder.  
 
 Vi har også fået implementeret nogle knapper i spillet, såsom f.eks. ”Tilbage” knappen i hvert rum, hvor vi har fået skrevet noget kode til den, så den tager spilleren tilbage til vores main hub.  
 
 I morgen er planen at vi skal være færdige med at designe alle vores rum rent grafisk, så vi kan komme i gang med at kode vores aktiviteter ind i rummene.
+
+
+# 29/11-22 
+
+08-16   
+
+Dagen startede med et vejledermøde, hvor vi havde problemer med at få vores images til at fungere samtidigt i SceneBuilder og IntelliJ. Vi brugte lidt tid på at snakke om dette, hvorefter vi efter vejledermødet gik i gang med at løse problemet.  
+
+Da vi fandt en løsning, fik vi alle færdiggjort de overordnede grafiske designs til alle rummene. Herefter gik vi i gang med at prøve os frem med at kode de diverse aktiviteter ind i rummene.  
+
+Hen mod slutningen af mødet har vi aftalt at mødes online i morgen, så vi kan kode videre i vores rum.  
+
+
+# 30/11-22 
+
+12-15   
+
+Vi har arbejdet videre med at kode de diverse aktiviteter ind i rummene, hvor Peter, Amila, Mustafa og Danieal har fået til opgave at få faktaboks og pointsystem til at fungere i deres rum. Dan har kodet videre på ”MainHub” og ”Weekday”, for at f.eks. implementere, at spilleren skal igennem alle rummene kronologisk første gang spillet spilles.  
+
+Vi har aftalt at mødes online igen på lørdag, for at arbejde videre med ovenstående opgaver.  
+
+
+# 03/12-22 
+
+13-16 
+
+I dag har vi bare arbejdet videre med de samme opgaver som i går. Vi har haft det lidt svært med at få de forskellige aktiviteter til at fungere i nogle af rummene, da der var en del bøvl med ”NullPointerException”. Vores generelle stats system har vi fået til at fungere, hvor vi mangler at implementere de forskellige pointsystemer til de passende rum, f.eks. at rygning i rygerummet trækker point fra lungerne og hjertet.  
+
+Vi har aftalt at mødes igen mandag, så vi kan få arbejdet videre.  
+
+
+# 05/12-22 
+
+13-16 
+
+Vi har haft de samme problemer med ”NullPointerException” som i lørdags. Vi har arbejdet videre med vores rum, hvor nogle af rummene har fået de sidste små detaljer tilføjet, og resten af rummene stadig mangler at få faktaboksene og pointsystemet implementeret.  
+
+Derudover har vi haft en del problemer med vores merging af vores branches, da der forekom en del overlapninger.  
+
+
+# 06/12-22 
+
+08-23 
+
+Dagen startede ud med, at vi fandt ud af, at vores ”NullPointerException” forekom, fordi vi skulle lave forskellige controllers til vores rum. Da vi ordnede dette fik vi aktiviteterne til at fungere i rummene, eftersom vores ChoiceBox endelig virker.  
+
+Derefter havde vi et vejledermøde, hvor vi fik snakket om de diverse problemer vi stødte ind på i løbet af ugen. Dan og Peter besluttede sig herefter for at implementere et minigame i ”Kantine” rummet, da de ønskede, at spilleren fik mere at interagere med i spillet. 
+
+Amila, Mustafa og Danieal færdiggjorde pointsystemerne i deres rum, hvor Amila også tilføjede flere små designelementer til rummene. Dan og Peter tilføjede også et nyt rum kaldet ”Overview”, hvor de gjorde det muligt for spilleren at se hvordan spillerens ”stats” ser ud efter 3, 6, 9 og 12 måneder. 
+
+Til slut tog vi alle tid til at dobbelttjekke, at alt virkede som det skulle, inden vi afleverede projektet.  
+
+
+# 13/12-22 
+
+08-16 
+
+Det første vi gjorde i dag, var at uddelegere emnerne i rapporten, så vi alle vidste hvad vi hver især skulle lave. Resten af dagen gik med rapportskrivning, hvor vi i slutningen på dagen aftalte at mødes online på torsdag, så vi kan skrive konklusionen og perspektiveringen sammen.  
+
+Vi har aftalt internt at blive færdige med vores uddelegerede opgaver inden torsdag, så vi kan fokusere på konklusionen og perspektiveringen. 
+
+
+# 15/12-22 
+
+10-02 
+
+ Til i dag har vi haft opgaver, som vi skulle være færdige med. Derudover har der været resterende opgaver, som vi også har uddelegeret mellem hinanden. Vi aftalte også at det vi ikke blev færdige med i dag skal laves til i morgen, så vi bare skal fokusere på det sidste og korrekturlæsning.  
+
+
+# 16/12-22 
+
+10-16 
+
+I dag har vi brugt på at skrive procesevaluering, konklusion og løse ender vi ikke blev færdige med i går. Derudover endte vi med til sidst at læse alt igennem for at omformulere og korrekturlæsning inden vi skulle aflevere. 
+
+
+
+
+
+
+
+
 
 
 
